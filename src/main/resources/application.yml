@@ -1,0 +1,12 @@
+server:
+  port: 8081
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/finance
+    username: erlik
+    password: 1452
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
